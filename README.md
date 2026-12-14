@@ -6,12 +6,11 @@
 ## Запуск
 
     python main.py
+    python cli.py
 
-## Тесты (их нужно написать)
+## Тесты
 
-Положи файлы вида `tests/test_*.py` и запускай:
-
-    python -m unittest discover -v
+    python -m unittest tests.<ваш тест>
 
 ## Правила бизнес-логики
 
