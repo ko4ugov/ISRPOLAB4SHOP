@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 
-from main import handle, main
+from cli import handle, main
 from shop import Cart
 
 
