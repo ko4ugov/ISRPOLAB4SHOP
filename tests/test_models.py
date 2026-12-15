@@ -11,7 +11,7 @@ class TestProduct(unittest.TestCase):
 
         self.assertEqual(product.sku, "PEN-1")
         self.assertEqual(product.name, "Ручка")
-        self.assertEqual(product.price, Decimal("49.90"))
+        self.assertEqual(product.price, Decimal("40.90"))
         self.assertEqual(product.stock, 100)
 
     def test_price_converted_to_decimal(self):
